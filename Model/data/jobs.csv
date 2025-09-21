@@ -1,0 +1,11 @@
+job_id,title,description,company_id,deadline,status
+20000001,Software Engineer,พัฒนาเว็บและบริการ,10000001,2025-10-15,open
+20000002,Data Scientist,วิเคราะห์ข้อมูล,10000001,2025-09-30,open
+20000003,Frontend Developer,ออกแบบ UI,10000002,2025-10-10,open
+20000004,Backend Developer,API and DB,10000002,2025-11-01,open
+20000005,QA Engineer,ทดสอบระบบ,10000001,2025-09-20,closed
+20000006,DevOps Engineer,CI/CD & infra,10000002,2025-10-25,open
+20000007,UI/UX Designer,ออกแบบ UX,10000001,2025-10-05,open
+20000008,System Analyst,วิเคราะห์ระบบ,10000002,2025-9-18,closed
+20000009,Mobile Developer,Android/iOS dev,10000001,2025-10-30,open
+20000010,Intern Software,ฝึกงานพัฒนา,10000002,2025-12-31,open

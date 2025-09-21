@@ -1,0 +1,12 @@
+candidate_id,first_name,last_name,email,is_admin
+30000001,Anucha,Prasit,anucha@example.com,False
+30000002,Supaporn,Sai,supaporn@example.com,False
+30000003,Nattapong,Srisuk,nattapong@example.com,False
+30000004,Kanya,Chai,kanya@example.com,False
+30000005,Somchai,Lee,somchai@example.com,False
+30000006,Paricha,Ram,paricha@example.com,False
+30000007,Warin,Noi,warin@example.com,False
+30000008,Ploy,Than,ploy@example.com,False
+30000009,Siri,Ma,siri@example.com,False
+30000010,Kittipong,Pan,kittipong@example.com,False
+99999999,Admin,admin,admin@jobfair.com,True
